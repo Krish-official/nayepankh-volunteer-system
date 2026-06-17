@@ -50,6 +50,7 @@ export const eventAPI = {
     api.post(`/events/${eventId}/register`, { volunteerId }),
 };
 
+// This is a test for github
 // Report APIs
 export const reportAPI = {
   getStats: () => api.get('/reports/stats'),
